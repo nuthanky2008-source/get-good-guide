@@ -1,0 +1,10 @@
+pycache/
+.pyc
+.venv/
+.env
+.env.
+*.db
+.db-
+.sqlite
+project-info.txt
+g3_code.txt

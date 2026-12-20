@@ -1,0 +1,4 @@
+# Get Good Guide runs with zero external Python runtime dependencies (Python 3.10+ stdlib).
+# Optional cloud/production enhancements:
+# psycopg[binary]>=3.2  # If migrating from SQLite to managed PostgreSQL
+# gunicorn>=22.0        # If deploying behind a WSGI adapter
